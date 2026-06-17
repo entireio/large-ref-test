@@ -1,0 +1,13 @@
+We are working on a new ref design for our cli, so far we are storing checkpoints in a branch entire/checkpoints/v1 in the future we want to switch this to refs pointing to a commit chain that only holds a single checkpoint and it's session. To test the feasability of this I want this repo to be a test repo where we generate a lot of refs and see how different forges handle this. 
+
+Can you make a small go program that can generate commits with a simple random file in it and store them under individual refs. The ref should have all the prefix entire/checkpoints and then a ULID should be generated, the last two characters from the ulid should be used as partition, so the end ref would look for example like this: entire/checkponts/GX/01KVBGX7XF55FX68ZGDRZ9HRGX 
+
+The go program should accept a param with how many refs should be generated
+
+---
+
+can we use go-git instead? latest v6 alpha version is fine
+
+---
+
+can you add a .gitignore for common go projects and also take the large-ref-test binary out

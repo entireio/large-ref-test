@@ -1,0 +1,28 @@
+{
+  "cli_version": "0.7.7-nightly.202606170803.4287f89a.0.20260617161127-7335c7df5f3d",
+  "checkpoint_id": "6d18b4fa05c5",
+  "strategy": "manual-commit",
+  "branch": "main",
+  "checkpoints_count": 2,
+  "files_touched": [
+    ".gitignore",
+    "go.mod",
+    "go.sum",
+    "main.go"
+  ],
+  "sessions": [
+    {
+      "metadata": "/6d/18b4fa05c5/0/metadata.json",
+      "transcript": "/6d/18b4fa05c5/0/full.jsonl",
+      "content_hash": "/6d/18b4fa05c5/0/content_hash.txt",
+      "prompt": "/6d/18b4fa05c5/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 5766,
+    "cache_creation_tokens": 22459,
+    "cache_read_tokens": 700077,
+    "output_tokens": 10861,
+    "api_call_count": 21
+  }
+}
